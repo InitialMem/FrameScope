@@ -2,6 +2,6 @@
 # This can be added to ~/.magic or /etc/magic or anywhere else magic
 # data is sourced from.
 
-# RenderDoc
-0 string  RDOC  RenderDoc Capture File
+# FrameScope
+0 string  RDOC  FrameScope capture file
 !:mime  application/x-renderdoc-capture

@@ -1,8 +1,21 @@
-<p align="center"><img src="https://user-images.githubusercontent.com/661798/36482670-f81601c0-170b-11e8-8adb-2365b346ac27.png" /></p>
+# FrameScope
 
 [![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
-[![CI](https://github.com/baldurk/renderdoc/actions/workflows/ci.yml/badge.svg?branch=v1.x&event=push)](https://github.com/baldurk/renderdoc/actions)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](docs/CODE_OF_CONDUCT.md) 
+
+FrameScope is a desktop graphics debugger based on [RenderDoc](https://github.com/baldurk/renderdoc). On Windows, open `renderdoc.sln` in Visual Studio and build the **Development | x64** configuration. Run `x64/Development/FrameScope.exe` to open the debugger. See the [build instructions](docs/CONTRIBUTING/Compiling.md) for other configurations.
+
+## 自用说明
+
+FrameScope 是基于 RenderDoc 的个人维护分支，供维护者学习图形渲染、调试自己的项目和分析已获授权的程序使用。Windows x64 用户可从 [FrameScope Releases](https://github.com/InitialMem/FrameScope/releases) 下载便携包。把整个 ZIP 解压到同一目录，再运行 `FrameScope.exe`。脚本仍使用 `import renderdoc` 和 `import qrenderdoc`，抓帧文件沿用 `.rdc`。
+
+## 免责声明
+
+此分支及其二进制包由分支维护者独立发布。RenderDoc 原作者及上游项目未为本发行版提供背书或支持。请在自己拥有或获准调试的程序上使用，并遵守相应软件的使用条款。软件按原样提供，相关保证与责任条款见 [LICENSE.md](LICENSE.md)。上游版权声明及随附第三方组件的许可证继续适用。
+
+## Upstream RenderDoc reference
+
+The downloads, support channels and platform information below are provided by the upstream project.
 
 RenderDoc is a frame-capture based graphics debugger, currently available for Vulkan, D3D11, D3D12, OpenGL, and OpenGL ES development on Windows, Linux, Android, and Nintendo Switch&trade;. It is completely open-source under the MIT license.
 

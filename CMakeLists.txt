@@ -200,7 +200,7 @@ if(EXISTS "${CMAKE_SOURCE_DIR}/.git/HEAD")
     endif()
 endif()
 
-project(RenderDoc CXX C)
+project(FrameScope CXX C)
 
 option(ENABLE_GL "Enable GL driver" ON)
 option(ENABLE_GLES "Enable GL ES driver" ON)
@@ -266,7 +266,7 @@ string(REGEX MATCH "[0-9]+" RENDERDOC_VERSION_MINOR "${MINOR_VERSION_LINE}")
 
 set(RENDERDOC_VERSION "${RENDERDOC_VERSION_MAJOR}.${RENDERDOC_VERSION_MINOR}")
 
-message(STATUS "Building RenderDoc version ${RENDERDOC_VERSION}")
+message(STATUS "Building FrameScope version ${RENDERDOC_VERSION}")
 
 if(RENDERDOC_VERSION_MAJOR STREQUAL "")
     message(FATAL_ERROR "Couldn't calculate major version")
@@ -356,7 +356,7 @@ if(cmake_build_type_lower STREQUAL "release" OR
    cmake_build_type_lower STREQUAL "relwithdebinfo" OR
    cmake_build_type_lower STREQUAL "minsizerel")
     add_definitions(-DRELEASE)
-    message(STATUS "Building RenderDoc in Release mode: ${CMAKE_BUILD_TYPE}")
+    message(STATUS "Building FrameScope in Release mode: ${CMAKE_BUILD_TYPE}")
     set(RELEASE_MODE 1)
 endif()
 

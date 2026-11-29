@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 #
-# RenderDoc documentation build configuration file, created by
+# FrameScope documentation build configuration file, created by
 # sphinx-quickstart on Thu May 12 16:59:09 2016.
 #
 # This file is execfile()d with the current directory set to its
@@ -91,7 +91,7 @@ source_suffix = '.rst'
 master_doc = 'index'
 
 # General information about the project.
-project = 'RenderDoc'
+project = 'FrameScope'
 copyright = '{0}, Baldur Karlsson'.format(datetime.date.today().year)
 author = 'Baldur Karlsson'
 
@@ -209,7 +209,7 @@ html_theme = 'alabaster'
 
 # The name for this set of Sphinx documents.
 # "<project> v<release> documentation" by default.
-html_title = 'RenderDoc documentation'
+html_title = 'FrameScope documentation'
 
 # A shorter title for the navigation bar.  Default is the same as html_title.
 #html_short_title = None
@@ -313,7 +313,7 @@ latex_elements = {
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-    (master_doc, 'RenderDoc.tex', 'RenderDoc Documentation',
+    (master_doc, 'FrameScope.tex', 'FrameScope Documentation',
      'Baldur Karlsson', 'manual'),
 ]
 
@@ -343,7 +343,7 @@ latex_documents = [
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
 man_pages = [
-    (master_doc, 'renderdoc', 'RenderDoc Documentation',
+    (master_doc, 'renderdoc', 'FrameScope Documentation',
      [author], 1)
 ]
 
@@ -357,8 +357,8 @@ man_pages = [
 # (source start file, target name, title, author,
 #  dir menu entry, description, category)
 texinfo_documents = [
-    (master_doc, 'RenderDoc', 'RenderDoc Documentation',
-     author, 'RenderDoc', 'One line description of project.',
+    (master_doc, 'FrameScope', 'FrameScope Documentation',
+     author, 'FrameScope', 'Frame capture and graphics debugging.',
      'Miscellaneous'),
 ]
 
@@ -385,9 +385,9 @@ html_context = {
     'show_source': False,
     'html_show_sourcelink': False,
     'display_github': True,
-    'github_user': 'baldurk',
-    'github_repo': 'renderdoc',
-    'github_version': 'v{0}'.format(version),
+    'github_user': 'InitialMem',
+    'github_repo': 'FrameScope',
+    'github_version': 'framescope',
     'conf_py_path': '/docs/',
 }
 
