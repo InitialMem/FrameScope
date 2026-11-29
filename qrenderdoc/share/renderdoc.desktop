@@ -1,6 +1,6 @@
 [Desktop Entry]
 Version=1.0
-Name=RenderDoc
+Name=FrameScope
 Comment=A stand-alone graphics API debugger
 Comment[ru]=Автономный отладчик графических API
 GenericName=Graphics Debugger
@@ -10,7 +10,7 @@ Terminal=false
 Type=Application
 X-MultipleArgs=false
 Categories=Development;
-Keywords=RenderDoc;
-Keywords[ru]=РендерДок;
+Keywords=FrameScope;RenderDoc;
+Keywords[ru]=FrameScope;РендерДок;
 StartupNotify=true
 MimeType=application/x-renderdoc-capture;

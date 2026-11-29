@@ -324,9 +324,14 @@ int main(int argc, char *argv[])
 #endif
 
   QApplication application(argc, argv);
+#if defined(Q_OS_WIN)
+  // Keep the existing settings and Python extension directories after renaming the executable.
+  application.setApplicationName(lit("qrenderdoc"));
+#endif
+  application.setApplicationDisplayName(lit("FrameScope"));
 
   QCommandLineParser parser;
-  parser.setApplicationDescription(tr("Qt UI for RenderDoc"));
+  parser.setApplicationDescription(tr("FrameScope graphics debugger"));
   QCommandLineOption helpOption = parser.addHelpOption();
   QCommandLineOption versionOption = parser.addVersionOption();
 
@@ -389,7 +394,7 @@ int main(int argc, char *argv[])
 
   if(parser.isSet(versionOption))
   {
-    printf("QRenderDoc v%s (%s)\n", MAJOR_MINOR_VERSION_STRING, RENDERDOC_GetCommitHash());
+    printf("FrameScope v%s (%s)\n", MAJOR_MINOR_VERSION_STRING, RENDERDOC_GetCommitHash());
 #if defined(DISTRIBUTION_VERSION)
     printf("Packaged for %s - %s\n", DISTRIBUTION_NAME, DISTRIBUTION_CONTACT);
 #endif

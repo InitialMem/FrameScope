@@ -57,11 +57,12 @@ int WINAPI wWinMain(_In_ HINSTANCE hInst, _In_opt_ HINSTANCE hPrevInstance, _In_
     w++;
   }
 
-  wcscat_s(curFile, 511, L"qrenderdoc.exe");
+  wcscat_s(curFile, 511, L"FrameScope.exe");
 
-  wcscpy_s(paramsAlloc, len, curFile);
+  wcscpy_s(paramsAlloc, len, L"\"");
+  wcscat_s(paramsAlloc, len, curFile);
 
-  wcscat_s(paramsAlloc, len, L" ");
+  wcscat_s(paramsAlloc, len, L"\" ");
 
   wcscat_s(paramsAlloc, len, lpCmdLine);
 

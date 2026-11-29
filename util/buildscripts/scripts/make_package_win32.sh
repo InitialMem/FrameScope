@@ -175,11 +175,11 @@ msiexec.exe -a $(native_path "${REPO_ROOT}"/dist/Installer64.msi) -qn TARGETDIR=
 
 # make msi manifests as above
 
-pushd "${REPO_ROOT}"/dist/msi32/PFiles/RenderDoc
+pushd "${REPO_ROOT}"/dist/msi32/PFiles/"FrameScope"
 find . -type f -exec md5sum {} \; | grep -v './LICENSE.rtf' > "${REPO_ROOT}"/dist/manifest_msi32.txt
 popd
 
-pushd "${REPO_ROOT}"/dist/msi64/PFiles/RenderDoc
+pushd "${REPO_ROOT}"/dist/msi64/PFiles/"FrameScope"
 find . -type f -exec md5sum {} \; | grep -v './LICENSE.rtf' > "${REPO_ROOT}"/dist/manifest_msi64.txt
 popd
 
